@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page not found | Saffron Table</title>
+    <meta name="description" content="The page you were looking for could not be found.">
+    <meta name="theme-color" content="#5a141f">
+
+    <!-- Open Graph (link previews) -->
+    <meta property="og:title" content="Page not found | Saffron Table">
+    <meta property="og:description" content="The page you were looking for could not be found.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Fonts: preconnect makes the Google Fonts request faster; display=swap shows text immediately -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lets CSS know JavaScript is available (used for the mobile menu) -->
+    <script>document.documentElement.className += " js";</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html" aria-label="Saffron Table - home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span class="brand-name">Saffron Table</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button"
+                    aria-expanded="false" aria-controls="primaryNav">
+                <span class="sr-only">Toggle navigation menu</span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="btn btn-primary btn-small" href="contact.html#reservation">Reserve a Table</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section">
+            <div class="container center">
+                <span class="eyebrow">Error 404</span>
+                <h1>Page not found</h1>
+                <p>Sorry, we could not find the page you were looking for.</p>
+                <div class="btn-row" style="justify-content:center;">
+                    <a class="btn btn-dark" href="index.html">Back to Home</a>
+                    <a class="btn btn-primary" href="menu.html">View the Menu</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div>
+                    <h2>Saffron Table</h2>
+                    <p>A modern Indian kitchen serving family recipes, fresh ingredients and warm hospitality.</p>
+                </div>
+
+                <div>
+                    <h2>Opening Hours</h2>
+                    <ul>
+                        <li>Tuesday - Friday: 12:00 - 23:00</li>
+                        <li>Saturday - Sunday: 11:00 - 23:30</li>
+                        <li>Monday: Closed</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>Find Us</h2>
+                    <address>
+                        12 Sample Street, Mumbai<br>
+                        <a href="tel:+911234567890">+91 12345 67890</a><br>
+                        <a href="mailto:hello@saffrontable.example">hello@saffrontable.example</a>
+                    </address>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Saffron Table. All rights reserved.</p>
+                <p>Demo website built for the Week 4 internship project. The business, address and contact details are fictional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

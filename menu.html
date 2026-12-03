@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Saffron Table</title>
+    <meta name="description" content="Browse the Saffron Table menu: tandoor starters, slow-cooked curries, biryani, breads, desserts and drinks. Filter by category.">
+    <meta name="theme-color" content="#5a141f">
+
+    <!-- Open Graph (link previews) -->
+    <meta property="og:title" content="Menu | Saffron Table">
+    <meta property="og:description" content="Browse the Saffron Table menu: tandoor starters, slow-cooked curries, biryani, breads, desserts and drinks. Filter by category.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Fonts: preconnect makes the Google Fonts request faster; display=swap shows text immediately -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lets CSS know JavaScript is available (used for the mobile menu) -->
+    <script>document.documentElement.className += " js";</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html" aria-label="Saffron Table - home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span class="brand-name">Saffron Table</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button"
+                    aria-expanded="false" aria-controls="primaryNav">
+                <span class="sr-only">Toggle navigation menu</span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" aria-current="page">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="btn btn-primary btn-small" href="contact.html#reservation">Reserve a Table</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-banner" aria-labelledby="page-title">
+            <div class="container">
+                <span class="eyebrow">Our Menu</span>
+                <h1 id="page-title">Food made to be shared</h1>
+                <p>Everything is cooked to order. Please tell your server about any allergies.</p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="menu-heading">
+            <div class="container">
+                <h2 id="menu-heading" class="sr-only">Menu items</h2>
+
+                <div class="filter-bar" role="group" aria-label="Filter menu by category">
+                    <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="filter-btn" data-filter="starters" aria-pressed="false">Starters</button>
+                    <button type="button" class="filter-btn" data-filter="mains" aria-pressed="false">Mains</button>
+                    <button type="button" class="filter-btn" data-filter="breads" aria-pressed="false">Breads &amp; Rice</button>
+                    <button type="button" class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+                    <button type="button" class="filter-btn" data-filter="drinks" aria-pressed="false">Drinks</button>
+                </div>
+
+                <p class="menu-count" id="menuCount" role="status" aria-live="polite">Showing 17 dishes</p>
+
+                <div class="legend" aria-hidden="true">
+                    <span><span class="diet"></span> Vegetarian</span>
+                    <span><span class="diet nonveg"></span> Non-vegetarian</span>
+                </div>
+
+                <div class="grid grid-3" id="menuGrid">
+                    <article class="card menu-item" data-category="starters">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Paneer Tikka Skewers</h3>
+                                <span class="menu-price">&#8377;320</span>
+                            </div>
+                            <p>Cottage cheese marinated in spiced yoghurt, charred in the tandoor.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="starters">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Hara Bhara Kebab</h3>
+                                <span class="menu-price">&#8377;280</span>
+                            </div>
+                            <p>Spinach, peas and potato patties, pan-seared until golden.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="starters">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet nonveg" role="img" aria-label="Non-vegetarian"></span>Chicken Malai Tikka</h3>
+                                <span class="menu-price">&#8377;360</span>
+                            </div>
+                            <p>Creamy cashew and cardamom marinated chicken, grilled soft and juicy.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="mains">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet nonveg" role="img" aria-label="Non-vegetarian"></span>Butter Chicken</h3>
+                                <span class="menu-price">&#8377;420</span>
+                            </div>
+                            <p>Tandoor-roasted chicken in a silky tomato, butter and cream gravy.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="mains">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Dal Makhani</h3>
+                                <span class="menu-price">&#8377;340</span>
+                            </div>
+                            <p>Black lentils simmered overnight with butter and cream.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="mains">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Palak Paneer</h3>
+                                <span class="menu-price">&#8377;360</span>
+                            </div>
+                            <p>Fresh cottage cheese in a smooth, lightly spiced spinach gravy.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="mains">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet nonveg" role="img" aria-label="Non-vegetarian"></span>Lamb Rogan Josh</h3>
+                                <span class="menu-price">&#8377;520</span>
+                            </div>
+                            <p>Slow-braised lamb in a Kashmiri chilli and fennel sauce.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="breads">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Garlic Naan</h3>
+                                <span class="menu-price">&#8377;90</span>
+                            </div>
+                            <p>Soft tandoor-baked bread brushed with garlic butter.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="breads">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Saffron Biryani</h3>
+                                <span class="menu-price">&#8377;380</span>
+                            </div>
+                            <p>Basmati rice layered with saffron, caramelised onions and whole spices.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="breads">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet nonveg" role="img" aria-label="Non-vegetarian"></span>Chicken Dum Biryani</h3>
+                                <span class="menu-price">&#8377;440</span>
+                            </div>
+                            <p>Marinated chicken and basmati sealed and slow-cooked on dum.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="breads">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Jeera Rice</h3>
+                                <span class="menu-price">&#8377;180</span>
+                            </div>
+                            <p>Fluffy basmati tempered with cumin seeds and ghee.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="desserts">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Gulab Jamun</h3>
+                                <span class="menu-price">&#8377;160</span>
+                            </div>
+                            <p>Warm milk dumplings soaked in rose and cardamom syrup.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="desserts">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Mango Kulfi</h3>
+                                <span class="menu-price">&#8377;180</span>
+                            </div>
+                            <p>Slow-churned Indian ice cream with Alphonso mango and pistachio.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="desserts">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Rasmalai</h3>
+                                <span class="menu-price">&#8377;200</span>
+                            </div>
+                            <p>Soft cottage cheese discs in chilled saffron milk.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="drinks">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Masala Chai</h3>
+                                <span class="menu-price">&#8377;90</span>
+                            </div>
+                            <p>Assam tea simmered with ginger, cardamom and fresh milk.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="drinks">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Sweet Lassi</h3>
+                                <span class="menu-price">&#8377;130</span>
+                            </div>
+                            <p>Thick, chilled yoghurt drink finished with a touch of rose.</p>
+                        </div>
+                    </article>
+                    <article class="card menu-item" data-category="drinks">
+                        <div class="card-body">
+                            <div class="menu-item-head">
+                                <h3><span class="diet" role="img" aria-label="Vegetarian"></span>Fresh Lime Soda</h3>
+                                <span class="menu-price">&#8377;110</span>
+                            </div>
+                            <p>Freshly squeezed lime, served sweet, salted or mixed.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band" aria-labelledby="menu-cta">
+            <div class="container">
+                <h2 id="menu-cta">Found something you like?</h2>
+                <p>Reserve your table and we will have it ready.</p>
+                <a class="btn btn-primary" href="contact.html#reservation">Reserve a Table</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div>
+                    <h2>Saffron Table</h2>
+                    <p>A modern Indian kitchen serving family recipes, fresh ingredients and warm hospitality.</p>
+                </div>
+
+                <div>
+                    <h2>Opening Hours</h2>
+                    <ul>
+                        <li>Tuesday - Friday: 12:00 - 23:00</li>
+                        <li>Saturday - Sunday: 11:00 - 23:30</li>
+                        <li>Monday: Closed</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>Find Us</h2>
+                    <address>
+                        12 Sample Street, Mumbai<br>
+                        <a href="tel:+911234567890">+91 12345 67890</a><br>
+                        <a href="mailto:hello@saffrontable.example">hello@saffrontable.example</a>
+                    </address>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Saffron Table. All rights reserved.</p>
+                <p>Demo website built for the Week 4 internship project. The business, address and contact details are fictional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Reservations | Saffron Table</title>
+    <meta name="description" content="Reserve a table at Saffron Table or send us a message. Find our address, phone number and opening hours.">
+    <meta name="theme-color" content="#5a141f">
+
+    <!-- Open Graph (link previews) -->
+    <meta property="og:title" content="Contact & Reservations | Saffron Table">
+    <meta property="og:description" content="Reserve a table at Saffron Table or send us a message. Find our address, phone number and opening hours.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Fonts: preconnect makes the Google Fonts request faster; display=swap shows text immediately -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lets CSS know JavaScript is available (used for the mobile menu) -->
+    <script>document.documentElement.className += " js";</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html" aria-label="Saffron Table - home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span class="brand-name">Saffron Table</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button"
+                    aria-expanded="false" aria-controls="primaryNav">
+                <span class="sr-only">Toggle navigation menu</span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                    <li><a class="btn btn-primary btn-small" href="contact.html#reservation">Reserve a Table</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-banner" aria-labelledby="page-title">
+            <div class="container">
+                <span class="eyebrow">Contact Us</span>
+                <h1 id="page-title">Reserve a table or say hello</h1>
+                <p>Book online in under a minute, or send us a message and we will reply within one working day.</p>
+            </div>
+        </section>
+
+        <!-- RESERVATION -->
+        <section class="section" id="reservation" aria-labelledby="reservation-title">
+            <div class="container layout-2col">
+
+                <div>
+                    <h2 id="reservation-title">Reserve a table</h2>
+                    <p>Fields marked <span class="req" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+
+                    <div class="form-card">
+
+                        <form id="reservationForm" data-validate data-success="reservationSuccess" novalidate>
+                            <div class="form-summary" role="alert" hidden></div>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="res-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                                    <input type="text" id="res-name" name="name" autocomplete="name" placeholder="e.g. Priya Sharma" required aria-required="true" aria-describedby="res-name-error">
+                                    <span class="error-message" id="res-name-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-email">Email <span class="req" aria-hidden="true">*</span></label>
+                                    <input type="email" id="res-email" name="email" autocomplete="email" placeholder="you@example.com" required aria-required="true" aria-describedby="res-email-error">
+                                    <span class="error-message" id="res-email-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                                    <input type="tel" id="res-phone" name="phone" autocomplete="tel" placeholder="98765 43210" required aria-required="true" aria-describedby="res-phone-hint res-phone-error">
+                                    <p class="field-hint" id="res-phone-hint">10-digit mobile number</p>
+                                    <span class="error-message" id="res-phone-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-guests">Guests <span class="req" aria-hidden="true">*</span></label>
+                                    <input type="number" id="res-guests" name="guests" min="1" max="12" step="1" inputmode="numeric" placeholder="2" required aria-required="true" aria-describedby="res-guests-hint res-guests-error">
+                                    <p class="field-hint" id="res-guests-hint">Between 1 and 12 guests</p>
+                                    <span class="error-message" id="res-guests-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-date">Date <span class="req" aria-hidden="true">*</span></label>
+                                    <input type="date" id="res-date" name="date" required aria-required="true" aria-describedby="res-date-hint res-date-error">
+                                    <p class="field-hint" id="res-date-hint">Closed on Mondays</p>
+                                    <span class="error-message" id="res-date-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="res-time">Time <span class="req" aria-hidden="true">*</span></label>
+                                    <select id="res-time" name="time" required aria-required="true" aria-describedby="res-time-error">
+                                        <option value="">Choose a time</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="12:30">12:30 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="13:30">1:30 PM</option>
+                                    <option value="14:00">2:00 PM</option>
+                                    <option value="14:30">2:30 PM</option>
+                                    <option value="15:00">3:00 PM</option>
+                                    <option value="15:30">3:30 PM</option>
+                                    <option value="16:00">4:00 PM</option>
+                                    <option value="16:30">4:30 PM</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="21:30">9:30 PM</option>
+                                    </select>
+                                    <span class="error-message" id="res-time-error"></span>
+                                </div>
+
+                                <div class="form-group full">
+                                    <label for="res-notes">Special requests (optional)</label>
+                                    <textarea id="res-notes" name="notes" data-counter="300" placeholder="Allergies, celebrations, seating preferences..." aria-describedby="res-notes-count res-notes-error"></textarea>
+                                    <p class="char-count" id="res-notes-count"></p>
+                                    <span class="error-message" id="res-notes-error"></span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-dark">Confirm Reservation</button>
+                        </form>
+
+                        <div class="form-success" id="reservationSuccess" tabindex="-1" role="status" hidden>
+                            <h3>Reservation request received!</h3>
+                            <p>Thank you. We will email you a confirmation shortly.</p>
+                            <dl>
+                                <dt>Name</dt><dd data-fill="name"></dd>
+                                <dt>Date</dt><dd data-fill="date"></dd>
+                                <dt>Time</dt><dd data-fill="time"></dd>
+                                <dt>Party size</dt><dd data-fill="guests"></dd>
+                            </dl>
+                            <p style="margin-top:16px;"><button type="button" class="btn btn-dark btn-small" data-reset-form>Make another reservation</button></p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <aside class="info-card" aria-labelledby="visit-title">
+                    <h2 id="visit-title">Visit us</h2>
+                    <address>
+                        Saffron Table<br>
+                        12 Sample Street, Mumbai<br>
+                        Phone: <a href="tel:+911234567890">+91 12345 67890</a><br>
+                        Email: <a href="mailto:hello@saffrontable.example">hello@saffrontable.example</a>
+                    </address>
+                    <h3>Opening hours</h3>
+                    <ul class="hours-list">
+                        <li><span>Tuesday - Friday</span><span>12:00 - 23:00</span></li>
+                        <li><span>Saturday - Sunday</span><span>11:00 - 23:30</span></li>
+                        <li><span>Monday</span><span>Closed</span></li>
+                    </ul>
+                    <p class="note-small" style="color:#f6e7d4;">Address and contact details are fictional demo content.</p>
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- MESSAGE FORM -->
+        <section class="section section-alt" id="message" aria-labelledby="message-title">
+            <div class="container layout-2col">
+
+                <div>
+                    <h2 id="message-title">Send us a message</h2>
+                    <p>Questions about events, private dining or feedback? Write to us below.</p>
+
+                    <div class="form-card">
+                        <form id="messageForm" data-validate data-success="messageSuccess" novalidate>
+                            <div class="form-summary" role="alert" hidden></div>
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="msg-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                                    <input type="text" id="msg-name" name="name" autocomplete="name" required aria-required="true" aria-describedby="msg-name-error">
+                                    <span class="error-message" id="msg-name-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="msg-email">Email <span class="req" aria-hidden="true">*</span></label>
+                                    <input type="email" id="msg-email" name="email" autocomplete="email" required aria-required="true" aria-describedby="msg-email-error">
+                                    <span class="error-message" id="msg-email-error"></span>
+                                </div>
+
+                                <div class="form-group full">
+                                    <label for="msg-subject">Subject <span class="req" aria-hidden="true">*</span></label>
+                                    <input type="text" id="msg-subject" name="subject" required aria-required="true" aria-describedby="msg-subject-error">
+                                    <span class="error-message" id="msg-subject-error"></span>
+                                </div>
+
+                                <div class="form-group full">
+                                    <label for="msg-message">Message <span class="req" aria-hidden="true">*</span></label>
+                                    <textarea id="msg-message" name="message" data-counter="500" required aria-required="true" aria-describedby="msg-message-count msg-message-error"></textarea>
+                                    <p class="char-count" id="msg-message-count"></p>
+                                    <span class="error-message" id="msg-message-error"></span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-dark">Send Message</button>
+                        </form>
+
+                        <div class="form-success" id="messageSuccess" tabindex="-1" role="status" hidden>
+                            <h3>Message sent!</h3>
+                            <p>Thank you for getting in touch. We usually reply within one working day.</p>
+                            <p style="margin-top:16px;"><button type="button" class="btn btn-dark btn-small" data-reset-form>Send another message</button></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>Good to know</h2>
+                    <details>
+                        <summary>Do you take walk-ins?</summary>
+                        <p>Yes, when tables are free. Reservations are recommended on weekends and evenings.</p>
+                    </details>
+                    <details>
+                        <summary>Do you cater for allergies?</summary>
+                        <p>Please tell us when booking or when you arrive. Our team will guide you through the safest options.</p>
+                    </details>
+                    <details>
+                        <summary>Can I book for a large group?</summary>
+                        <p>Online booking covers up to 12 guests. For larger groups or private events, send us a message.</p>
+                    </details>
+                    <details>
+                        <summary>Is there parking nearby?</summary>
+                        <p>Public parking is available a short walk from the restaurant (sample answer for this demo).</p>
+                    </details>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div>
+                    <h2>Saffron Table</h2>
+                    <p>A modern Indian kitchen serving family recipes, fresh ingredients and warm hospitality.</p>
+                </div>
+
+                <div>
+                    <h2>Opening Hours</h2>
+                    <ul>
+                        <li>Tuesday - Friday: 12:00 - 23:00</li>
+                        <li>Saturday - Sunday: 11:00 - 23:30</li>
+                        <li>Monday: Closed</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>Find Us</h2>
+                    <address>
+                        12 Sample Street, Mumbai<br>
+                        <a href="tel:+911234567890">+91 12345 67890</a><br>
+                        <a href="mailto:hello@saffrontable.example">hello@saffrontable.example</a>
+                    </address>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Saffron Table. All rights reserved.</p>
+                <p>Demo website built for the Week 4 internship project. The business, address and contact details are fictional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/validation.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Saffron Table</title>
+    <meta name="description" content="Learn the story behind Saffron Table, our values, and the team who cook and serve every day.">
+    <meta name="theme-color" content="#5a141f">
+
+    <!-- Open Graph (link previews) -->
+    <meta property="og:title" content="About Us | Saffron Table">
+    <meta property="og:description" content="Learn the story behind Saffron Table, our values, and the team who cook and serve every day.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Fonts: preconnect makes the Google Fonts request faster; display=swap shows text immediately -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lets CSS know JavaScript is available (used for the mobile menu) -->
+    <script>document.documentElement.className += " js";</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html" aria-label="Saffron Table - home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span class="brand-name">Saffron Table</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button"
+                    aria-expanded="false" aria-controls="primaryNav">
+                <span class="sr-only">Toggle navigation menu</span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html" aria-current="page">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="btn btn-primary btn-small" href="contact.html#reservation">Reserve a Table</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-banner" aria-labelledby="page-title">
+            <div class="container">
+                <span class="eyebrow">About Us</span>
+                <h1 id="page-title">A kitchen built on family</h1>
+                <p>From a small home kitchen to a neighbourhood favourite.</p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="story-title">
+            <div class="container split">
+                <div>
+                    <span class="eyebrow">Our Story</span>
+                    <h2 id="story-title">Where it all began</h2>
+                    <p>Saffron Table started as weekend lunches in a family kitchen, where three generations cooked together and the whole neighbourhood was invited to eat. Friends kept asking for the recipes, so we opened a small restaurant to share them properly.</p>
+                    <p>Today we still cook the same way: spices are ground in small batches, gravies are simmered slowly, and nothing leaves the kitchen that we would not serve at our own table.</p>
+
+                    <div class="stats">
+                        <div class="stat"><strong>12+</strong><span>Years cooking</span></div>
+                        <div class="stat"><strong>40</strong><span>Signature dishes</span></div>
+                        <div class="stat"><strong>25k</strong><span>Happy guests</span></div>
+                        <div class="stat"><strong>4.8</strong><span>Average rating</span></div>
+                    </div>
+                    <p class="note-small">Figures are sample content for this demo website.</p>
+                </div>
+                <div>
+                    <picture>
+                <source type="image/webp" srcset="images/about-800.webp 800w">
+                <img src="images/about-800.jpg" srcset="images/about-800.jpg 800w"
+                     alt="A warmly lit restaurant dining room with hanging lamps and candlelit tables" width="800" height="600" loading="lazy" decoding="async">
+            </picture>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" aria-labelledby="values-title">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="eyebrow">What We Believe</span>
+                    <h2 id="values-title">Our values</h2>
+                </div>
+                <div class="grid grid-3">
+                    <article class="card"><div class="card-body"><h3>Honest ingredients</h3><p>We keep our menu seasonal and our sourcing simple, so the flavour of good produce does the talking.</p></div></article>
+                    <article class="card"><div class="card-body"><h3>Patience in the pot</h3><p>Great curries cannot be rushed. Our gravies cook for hours so every spice has time to settle.</p></div></article>
+                    <article class="card"><div class="card-body"><h3>Everyone is family</h3><p>Whether it is your first visit or your fiftieth, you will be welcomed like someone we have been waiting for.</p></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="team-title">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="eyebrow">The Team</span>
+                    <h2 id="team-title">Meet the people behind the plates</h2>
+                </div>
+                <div class="grid grid-3">
+                    <article class="card team-card"><div class="card-body"><div class="avatar" aria-hidden="true">A</div><h3>Anil Verma</h3><p class="role">Head Chef</p><p>Leads the kitchen with 20 years of tandoor and curry experience.</p></div></article>
+                    <article class="card team-card"><div class="card-body"><div class="avatar" aria-hidden="true">M</div><h3>Meera Verma</h3><p class="role">Founder &amp; Host</p><p>Keeps the family recipes alive and greets every guest at the door.</p></div></article>
+                    <article class="card team-card"><div class="card-body"><div class="avatar" aria-hidden="true">S</div><h3>Sameer Khan</h3><p class="role">Restaurant Manager</p><p>Makes sure every table is looked after from the first welcome to the last cup of chai.</p></div></article>
+                </div>
+                <p class="note-small center">Team members are fictional characters for this demo website.</p>
+            </div>
+        </section>
+
+        <section class="cta-band" aria-labelledby="about-cta">
+            <div class="container">
+                <h2 id="about-cta">Come and taste the story</h2>
+                <p>We would love to cook for you. Reserve a table for your next occasion.</p>
+                <a class="btn btn-primary" href="contact.html#reservation">Reserve a Table</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div>
+                    <h2>Saffron Table</h2>
+                    <p>A modern Indian kitchen serving family recipes, fresh ingredients and warm hospitality.</p>
+                </div>
+
+                <div>
+                    <h2>Opening Hours</h2>
+                    <ul>
+                        <li>Tuesday - Friday: 12:00 - 23:00</li>
+                        <li>Saturday - Sunday: 11:00 - 23:30</li>
+                        <li>Monday: Closed</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>Find Us</h2>
+                    <address>
+                        12 Sample Street, Mumbai<br>
+                        <a href="tel:+911234567890">+91 12345 67890</a><br>
+                        <a href="mailto:hello@saffrontable.example">hello@saffrontable.example</a>
+                    </address>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Saffron Table. All rights reserved.</p>
+                <p>Demo website built for the Week 4 internship project. The business, address and contact details are fictional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

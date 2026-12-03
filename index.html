@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saffron Table | Modern Indian Restaurant</title>
+    <meta name="description" content="Saffron Table is a modern Indian restaurant serving family recipes made with fresh ingredients. View our menu and reserve a table online.">
+    <meta name="theme-color" content="#5a141f">
+
+    <!-- Open Graph (link previews) -->
+    <meta property="og:title" content="Saffron Table | Modern Indian Restaurant">
+    <meta property="og:description" content="Saffron Table is a modern Indian restaurant serving family recipes made with fresh ingredients. View our menu and reserve a table online.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Fonts: preconnect makes the Google Fonts request faster; display=swap shows text immediately -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Lets CSS know JavaScript is available (used for the mobile menu) -->
+    <script>document.documentElement.className += " js";</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html" aria-label="Saffron Table - home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span class="brand-name">Saffron Table</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button"
+                    aria-expanded="false" aria-controls="primaryNav">
+                <span class="sr-only">Toggle navigation menu</span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="btn btn-primary btn-small" href="contact.html#reservation">Reserve a Table</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- HERO -->
+        <section class="hero" aria-labelledby="hero-title">
+            <picture>
+                <source type="image/webp" srcset="images/hero-800.webp 800w, images/hero-1600.webp 1600w" sizes="100vw">
+                <img src="images/hero-1600.jpg" srcset="images/hero-800.jpg 800w, images/hero-1600.jpg 1600w" sizes="100vw"
+                     alt="" width="1600" height="800" fetchpriority="high">
+            </picture>
+            <div class="container">
+                <div class="hero-content">
+                    <span class="eyebrow">Modern Indian Kitchen</span>
+                    <h1 id="hero-title">Family recipes, served with love</h1>
+                    <p>Slow-cooked curries, smoky tandoor grills and fragrant biryani, made fresh every day from ingredients we trust.</p>
+                    <div class="btn-row">
+                        <a class="btn btn-primary" href="menu.html">View the Menu</a>
+                        <a class="btn btn-outline" href="contact.html#reservation">Book a Table</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY US -->
+        <section class="section" aria-labelledby="why-title">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="eyebrow">Why Saffron Table</span>
+                    <h2 id="why-title">Cooked the way it should be</h2>
+                    <p>Three simple promises behind every plate we send out of the kitchen.</p>
+                </div>
+
+                <div class="grid grid-3">
+                    <article class="card"><div class="card-body">
+                        <div class="icon-circle" aria-hidden="true">&#127807;</div>
+                        <h3>Fresh ingredients</h3>
+                        <p>Vegetables, dairy and spices are sourced from trusted local suppliers and delivered every morning.</p>
+                    </div></article>
+
+                    <article class="card"><div class="card-body">
+                        <div class="icon-circle" aria-hidden="true">&#127858;</div>
+                        <h3>Family recipes</h3>
+                        <p>Our curries follow recipes handed down through generations, slow-cooked for deep, balanced flavour.</p>
+                    </div></article>
+
+                    <article class="card"><div class="card-body">
+                        <div class="icon-circle" aria-hidden="true">&#128367;</div>
+                        <h3>Warm ambience</h3>
+                        <p>A cosy, softly lit dining room that is perfect for family dinners, celebrations and quiet date nights.</p>
+                    </div></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED DISHES -->
+        <section class="section section-alt" aria-labelledby="featured-title">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Signature Dishes</span>
+                    <h2 id="featured-title">Guest favourites</h2>
+                    <p>The plates our regulars come back for, again and again.</p>
+                </div>
+
+                <div class="grid grid-3">
+
+                <article class="card">
+                    <div class="card-image">
+                        <picture>
+                <source type="image/webp" srcset="images/dish-butter-chicken.webp 480w">
+                <img src="images/dish-butter-chicken.jpg" srcset="images/dish-butter-chicken.jpg 480w"
+                     alt="A bowl of creamy butter chicken curry garnished with cream and coriander" width="480" height="360" loading="lazy" decoding="async">
+            </picture>
+                    </div>
+                    <div class="card-body">
+                        <h3>Butter Chicken</h3>
+                        <p>Tandoor-roasted chicken in a silky tomato, butter and cream gravy.</p>
+                        <span class="price-tag">&#8377;420</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <picture>
+                <source type="image/webp" srcset="images/dish-paneer-tikka.webp 480w">
+                <img src="images/dish-paneer-tikka.jpg" srcset="images/dish-paneer-tikka.jpg 480w"
+                     alt="Skewers of grilled paneer tikka served with onion rings and lemon" width="480" height="360" loading="lazy" decoding="async">
+            </picture>
+                    </div>
+                    <div class="card-body">
+                        <h3>Paneer Tikka Skewers</h3>
+                        <p>Cottage cheese marinated in spiced yoghurt and charred in the tandoor.</p>
+                        <span class="price-tag">&#8377;320</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image">
+                        <picture>
+                <source type="image/webp" srcset="images/dish-biryani.webp 480w">
+                <img src="images/dish-biryani.jpg" srcset="images/dish-biryani.jpg 480w"
+                     alt="A plate of fragrant saffron biryani rice garnished with fresh mint" width="480" height="360" loading="lazy" decoding="async">
+            </picture>
+                    </div>
+                    <div class="card-body">
+                        <h3>Saffron Biryani</h3>
+                        <p>Long-grain basmati layered with saffron, caramelised onions and whole spices.</p>
+                        <span class="price-tag">&#8377;380</span>
+                    </div>
+                </article>
+                </div>
+
+                <p class="center" style="margin-top:32px;"><a class="btn btn-dark" href="menu.html">See the Full Menu</a></p>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section" aria-labelledby="reviews-title">
+            <div class="container">
+                <div class="section-head center">
+                    <span class="eyebrow">Kind Words</span>
+                    <h2 id="reviews-title">What our guests say</h2>
+                </div>
+
+                <div class="grid grid-3">
+                    <figure class="quote" style="margin:0;">
+                        <blockquote>The dal makhani tasted exactly like my grandmother's. We have already booked again for next week.</blockquote>
+                        <figcaption><cite>Aarti S.</cite></figcaption>
+                    </figure>
+                    <figure class="quote" style="margin:0;">
+                        <blockquote>Friendly staff, generous portions and the biryani is outstanding. A real find.</blockquote>
+                        <figcaption><cite>Rohan M.</cite></figcaption>
+                    </figure>
+                    <figure class="quote" style="margin:0;">
+                        <blockquote>We celebrated our anniversary here. Lovely atmosphere and the kulfi was the perfect finish.</blockquote>
+                        <figcaption><cite>Neha &amp; Karan</cite></figcaption>
+                    </figure>
+                </div>
+                <p class="note-small center">Sample reviews written for this demo website.</p>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-band" aria-labelledby="cta-title">
+            <div class="container">
+                <h2 id="cta-title">Hungry? Let us save you a table.</h2>
+                <p>Reservations are open Tuesday to Sunday. Book online in under a minute.</p>
+                <a class="btn btn-primary" href="contact.html#reservation">Reserve a Table</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div>
+                    <h2>Saffron Table</h2>
+                    <p>A modern Indian kitchen serving family recipes, fresh ingredients and warm hospitality.</p>
+                </div>
+
+                <div>
+                    <h2>Opening Hours</h2>
+                    <ul>
+                        <li>Tuesday - Friday: 12:00 - 23:00</li>
+                        <li>Saturday - Sunday: 11:00 - 23:30</li>
+                        <li>Monday: Closed</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2>Find Us</h2>
+                    <address>
+                        12 Sample Street, Mumbai<br>
+                        <a href="tel:+911234567890">+91 12345 67890</a><br>
+                        <a href="mailto:hello@saffrontable.example">hello@saffrontable.example</a>
+                    </address>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Saffron Table. All rights reserved.</p>
+                <p>Demo website built for the Week 4 internship project. The business, address and contact details are fictional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
